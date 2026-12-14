@@ -1,0 +1,76 @@
+{
+  "outputFps": 30,
+  "ranges": [
+    {
+      "from": 0,
+      "to": 95,
+      "step": 3
+    },
+    {
+      "from": 95,
+      "to": 130,
+      "step": 1
+    },
+    {
+      "from": 130,
+      "to": 340,
+      "step": 3
+    },
+    {
+      "from": 340,
+      "to": 443,
+      "step": 1
+    },
+    {
+      "from": 443,
+      "to": 1126,
+      "step": 3
+    },
+    {
+      "from": 1126,
+      "to": 1319,
+      "step": 1
+    },
+    {
+      "from": 1319,
+      "to": 2589,
+      "step": 3
+    },
+    {
+      "from": 2589,
+      "to": 3405,
+      "step": 1
+    },
+    {
+      "from": 3405,
+      "to": 5211,
+      "step": 3
+    },
+    {
+      "from": 5211,
+      "to": 5351,
+      "step": 1
+    },
+    {
+      "from": 5351,
+      "to": 6605,
+      "step": 3
+    },
+    {
+      "from": 6605,
+      "to": 6674,
+      "step": 1
+    },
+    {
+      "from": 6674,
+      "to": 6696,
+      "step": 3
+    },
+    {
+      "from": 6696,
+      "to": 6756,
+      "step": 1
+    }
+  ],
+  "reason": "Cadencia de cutout por bloques; datos y acciones continuas a 30 fps. Cortes y audio conservan sus fotogramas reales."
+}

@@ -1,0 +1,7 @@
+{
+  "signature": "Firma original del canal, no sintetizada",
+  "signatureAtSeconds": 223.2,
+  "durationSeconds": 225.2,
+  "originalMixPrefixIdentical": true,
+  "signatureSHA256": "d23ed6cb1ba40c300725ff681b9c81b2d395c8004af7687637063ed41dc6d032"
+}

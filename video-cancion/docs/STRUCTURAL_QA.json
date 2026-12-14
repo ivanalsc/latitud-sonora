@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSeconds": 225.2,
+  "shots": 78,
+  "captions": 82,
+  "assets": 20,
+  "gapFree": true,
+  "missingAssets": [],
+  "maxCaptionLines": 2,
+  "previousCompositionsChanged": false
+}

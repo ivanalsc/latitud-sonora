@@ -1,0 +1,63 @@
+[aist#0:0/pcm_s16le @ 0000020588989cc0] Guessed Channel Layout: stereo
+Input #0, wav, from 'public/master.wav':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Duration: 00:03:43.20, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s
+      Metadata:
+        encoder         : Lavc61.19.100 pcm_s16le
+size=N/A time=00:00:05.70 bitrate=N/A speed=11.1x    
+size=N/A time=00:00:11.70 bitrate=N/A speed=11.4x    
+size=N/A time=00:00:17.00 bitrate=N/A speed=10.9x    
+size=N/A time=00:00:22.00 bitrate=N/A speed=10.6x    
+size=N/A time=00:00:28.80 bitrate=N/A speed=11.1x    
+size=N/A time=00:00:35.80 bitrate=N/A speed=11.5x    
+size=N/A time=00:00:42.80 bitrate=N/A speed=11.8x    
+size=N/A time=00:00:49.20 bitrate=N/A speed=11.9x    
+size=N/A time=00:00:55.90 bitrate=N/A speed=  12x    
+size=N/A time=00:01:02.50 bitrate=N/A speed=12.1x    
+size=N/A time=00:01:09.50 bitrate=N/A speed=12.2x    
+size=N/A time=00:01:18.40 bitrate=N/A speed=12.6x    
+size=N/A time=00:01:26.20 bitrate=N/A speed=12.8x    
+size=N/A time=00:01:32.20 bitrate=N/A speed=12.7x    
+size=N/A time=00:01:38.70 bitrate=N/A speed=12.7x    
+size=N/A time=00:01:45.10 bitrate=N/A speed=12.7x    
+size=N/A time=00:01:50.90 bitrate=N/A speed=12.6x    
+size=N/A time=00:01:57.50 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:03.30 bitrate=N/A speed=12.5x    
+size=N/A time=00:02:09.90 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:16.70 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:23.30 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:29.90 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:36.10 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:43.40 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:50.00 bitrate=N/A speed=12.6x    
+size=N/A time=00:02:56.50 bitrate=N/A speed=12.6x    
+size=N/A time=00:03:03.40 bitrate=N/A speed=12.6x    
+size=N/A time=00:03:09.80 bitrate=N/A speed=12.6x    
+size=N/A time=00:03:16.00 bitrate=N/A speed=12.6x    
+size=N/A time=00:03:22.00 bitrate=N/A speed=12.5x    
+size=N/A time=00:03:28.40 bitrate=N/A speed=12.5x    
+size=N/A time=00:03:35.70 bitrate=N/A speed=12.6x    
+[Parsed_loudnorm_0 @ 000002058891cf00] 
+{
+	"input_i" : "-16.26",
+	"input_tp" : "-4.51",
+	"input_lra" : "2.60",
+	"input_thresh" : "-26.82",
+	"output_i" : "-15.94",
+	"output_tp" : "-3.97",
+	"output_lra" : "2.50",
+	"output_thresh" : "-26.51",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.06"
+}
+[out#0/null @ 0000020588985440] video:0KiB audio:167400KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:03:43.20 bitrate=N/A speed=12.6x    

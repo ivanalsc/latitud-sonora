@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "frames": 6756,
+    "duration": 225.2,
+    "codec": "h264",
+    "pixelFormat": "yuvj420p"
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "sampleRate": "48000"
+  },
+  "narrationSHA256": "ddb85fc2cb6158355331820ffc92753f5a1bcb5baeeba30bb9e29037e5101d85",
+  "videoSHA256": "1ef9d4d8f9858bfd24d4176871296751d504e0b74b8a111cd2a979d2aaae36f4",
+  "originalNarrationIdentical": true,
+  "blackIntervals": [
+    [
+      222.466667,
+      223.166667,
+      0.7
+    ]
+  ],
+  "encodedSceneSamples": 78,
+  "typeScript": "passed",
+  "structuralQA": "passed",
+  "renderedLocally": true,
+  "closingSignatureAdded": true,
+  "previousVideoBitstreamIdentical": true
+}

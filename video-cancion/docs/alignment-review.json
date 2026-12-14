@@ -1,0 +1,77 @@
+[
+  {
+    "script": "diez",
+    "heard": "10",
+    "tag": "replace"
+  },
+  {
+    "script": "2000, veinte.",
+    "heard": "2020.",
+    "tag": "replace"
+  },
+  {
+    "script": "diez.",
+    "heard": "10.",
+    "tag": "replace"
+  },
+  {
+    "script": "doce",
+    "heard": "12",
+    "tag": "replace"
+  },
+  {
+    "script": "doce",
+    "heard": "12",
+    "tag": "replace"
+  },
+  {
+    "script": "descubrís",
+    "heard": "descubrí",
+    "tag": "replace"
+  },
+  {
+    "script": "la siete",
+    "heard": "las 7",
+    "tag": "replace"
+  },
+  {
+    "script": "seis",
+    "heard": "6",
+    "tag": "replace"
+  },
+  {
+    "script": "dos",
+    "heard": "2",
+    "tag": "replace"
+  },
+  {
+    "script": "a",
+    "heard": "de",
+    "tag": "replace"
+  },
+  {
+    "script": "ocho.",
+    "heard": "8.",
+    "tag": "replace"
+  },
+  {
+    "script": "de",
+    "heard": "The",
+    "tag": "replace"
+  },
+  {
+    "script": "noventa,",
+    "heard": "90,",
+    "tag": "replace"
+  },
+  {
+    "script": "cuatro",
+    "heard": "4",
+    "tag": "replace"
+  },
+  {
+    "script": "doscientas",
+    "heard": "200",
+    "tag": "replace"
+  }
+]

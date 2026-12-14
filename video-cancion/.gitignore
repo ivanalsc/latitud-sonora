@@ -1,0 +1,8 @@
+node_modules/
+build/
+build-final/
+cache/
+docs/*-source.*
+docs/candidates/
+docs/voice*.wav
+docs/premaster.wav

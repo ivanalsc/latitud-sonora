@@ -1,0 +1,15 @@
+{
+  "sampleRate": 48000,
+  "narrationSpeed": 1,
+  "originalNarrationUnchanged": true,
+  "music": "Síntesis original; ocho bloques con cuatro tratamientos y silencios deliberados.",
+  "ambiences": "Diseño sonoro sintético original: no son registros de un supermercado o una familia real.",
+  "peakBeforeMaster": 0.79432213306427,
+  "musicRmsDb": -41.7402358626104,
+  "voiceRmsDb": -18.405039757879138,
+  "targetLufs": -16,
+  "targetTruePeak": -1.5,
+  "signatureAtSeconds": 223.2,
+  "signatureSource": "public/cierro-parentesis.mp3",
+  "durationSeconds": 225.2
+}
