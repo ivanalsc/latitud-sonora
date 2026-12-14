@@ -1,5 +1,5 @@
 import {copy,Lang,tr} from '@/lib/i18n';
-import {Track,safeMusic} from '@/lib/schema';
+import {ListeningTrack as Track,safeMusic} from '@/lib/schema';
 import Player from './Player';
 import Reach from './Reach';
 export default function MusicPick({t,l,n,label,modal=false}:{t:Track;l:Lang;n:number;label:string;modal?:boolean}){

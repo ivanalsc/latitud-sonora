@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {editorialSchema,readEditorialData,validateEditorial,sharedRows} from '../lib/editorial-data';
+import {pair,safeMusic} from '../lib/schema';
+const d=readEditorialData();
+test('exportación de producción válida sin los insumos privados',()=>{validateEditorial(d);assert.equal(d.fichas.length,35);assert.equal(d.fichas.reduce((n,f)=>n+f.seleccion.length,0),63);assert.equal(d.puntos.reduce((n,f)=>n+f.unicos.length,0),350);});
+test('pares y orientación conservan cero y ausencia',()=>{assert.equal(pair(d,'s','py','br',50)?.n,5);assert.equal(pair(d,'s','ni','sv',50)?.n,41);assert.equal(pair(d,'s','ar','br',50)?.n,0);assert.equal(pair(d,'s','pr','br',10),undefined);assert.deepEqual(sharedRows(d,'s','py','br'),sharedRows(d,'s','br','py').map(t=>({...t,a:t.b,b:t.a})));});
+test('todas las matrices comprobables coinciden con los agregados Top 10',()=>{for(const r of d.pares.filter(r=>r.corte===10))assert.equal(sharedRows(d,r.panel,r.a,r.b).length,r.n);});
+test('no se admiten listas completas ni campos de observaciones',()=>{const serialized=JSON.stringify(d);assert.doesNotMatch(serialized,/"(?:top|clave|artistas|observaciones|local10|sinGeo)"\s*:/);assert.equal(editorialSchema.safeParse({...d,observaciones:[]}).success,false);assert.equal(editorialSchema.safeParse({...d,fichas:[{...d.fichas[0],top:[]},...d.fichas.slice(1)]}).success,false);});
+test('historia y series seleccionadas preservan fechas y huecos',()=>{assert.equal(d.paneles.y.cierre,'2026-11-12');assert.equal(d.paneles.s.cierre,'2026-12-10');assert.equal(d.bbyWow.length,14);assert.equal(d.bbyWow.filter(r=>r.puesto===1).length,4);const pos=d.series.find(s=>s.tema.includes('Pós'))!;assert.equal(pos.py[0],null);assert.equal(pos.py[3],67);assert.equal(pos.py[4],9);assert.equal(d.series.length,5);});
+test('selecciones y enlaces oficiales seguros',()=>{for(const f of d.fichas){assert.ok(f.seleccion.some(t=>t.puesto===1));assert.ok(f.seleccion.some(t=>t.puesto===f.descubrir));for(const t of f.seleccion)assert.ok(safeMusic(t));}assert.equal(safeMusic({tipo:'track',url:'https://evil.test/track/4rKEWNZrYYo66knSxFxE2J'}),null);});

@@ -10,5 +10,6 @@ test('teclado sin audio, alcance conserva tema, capa y 200% equivalente',async({
  await page.goto('/es?panel=y&layer=unique');await expect(page.locator('.map-wrap')).toContainText('0 → 10');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
 });
 for(const route of ['/es/mercado/py?panel=s','/es/comparar?a=br&b=py&panel=s&k=50','/pt/historias','/en/metodo'])test(`axe ${route}`,async({page})=>{await page.goto(route);const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);});
-test('sin conexiones a terceros antes de acción y rutas inválidas',async({page})=>{const external:string[]=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:3000'))external.push(r.url());});await page.goto('/es/mercado/py?panel=s');await page.waitForLoadState('networkidle');expect(external).toEqual([]);expect((await page.goto('/es/comparar?a=invalid&b=br'))?.status()).toBe(404);expect((await page.goto('/es/no-existe'))?.status()).toBe(404);});
+test('sin conexiones a terceros antes de acción y rutas inválidas',async({page,baseURL})=>{const external:string[]=[];page.on('request',r=>{if(!r.url().startsWith(baseURL!))external.push(r.url());});await page.goto('/es/mercado/py?panel=s');await page.waitForLoadState('networkidle');expect(external).toEqual([]);expect((await page.goto('/es/comparar?a=invalid&b=br'))?.status()).toBe(404);expect((await page.goto('/es/no-existe'))?.status()).toBe(404);});
+
 

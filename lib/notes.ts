@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+import esNotes from '../content/notas.es.json';
 import {Lang} from './i18n';
 const keys=['y-ar','y-br','y-uy','y-py','y-cl','y-bo','y-pe','y-ec','y-co','y-gt','y-hn','y-sv','y-ni','y-cr','y-pa','y-mx','y-do','s-ar','s-br','s-uy','s-py','s-cl','s-bo','s-pe','s-ec','s-co','s-ve','s-gt','s-hn','s-sv','s-ni','s-cr','s-pa','s-mx','s-do'];
 const pt=[
@@ -75,4 +75,4 @@ const en=[
 'Neton Vega leads. Fuerza Regida, a regional Mexican group formed in California, ranks third.',
 'Te Imagino leads. De Amanecía, second here, appears only in this Top 50 across eighteen observed markets.'
 ];
-export function note(key:string,l:Lang){if(l==='es')return (JSON.parse(fs.readFileSync('.private/Latitud_Sonora_01/web/notas.json','utf8')) as Record<string,string>)[key];const i=keys.indexOf(key);return (l==='pt'?pt:en)[i];}
+export function note(key:string,l:Lang){if(l==='es')return (esNotes as Record<string,string>)[key];const i=keys.indexOf(key);return (l==='pt'?pt:en)[i];}

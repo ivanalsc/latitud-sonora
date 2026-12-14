@@ -2,6 +2,8 @@ import type { NextConfig } from 'next';
 const config: NextConfig = {
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
+  outputFileTracingIncludes: {'/*':['./content/*.json','./public/geo/americas.json']},
+  outputFileTracingExcludes: {'/*':['./.private/**/*'],'next-server':['./.private/**/*']},
   experimental: { cpus: 2 },
   async headers() { return [{source: '/:path*', headers: [
     {key:'X-Content-Type-Options',value:'nosniff'},

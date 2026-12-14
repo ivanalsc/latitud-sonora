@@ -1,5 +1,3 @@
-import {readData,validate,safeMusic} from '../lib/schema';
-const d=readData();validate(d);
-const invalid=d.fichas.flatMap(f=>f.top).filter(t=>!safeMusic(t));
-if(invalid.length)throw Error(`${invalid.length} enlaces inválidos`);
-console.log('Datos válidos: 21 mercados, 35 fichas, 350 posiciones, 578 pares; enlaces HTTPS e IDs válidos.');
+import {readEditorialData,validateEditorial} from '../lib/editorial-data';
+const d=readEditorialData();validateEditorial(d);
+console.log('Exportación editorial válida: 21 mercados, 35 fichas, 578 pares; build independiente de .private.');

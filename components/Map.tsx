@@ -4,7 +4,7 @@ import type {FeatureCollection,Geometry} from 'geojson';
 import Link from 'next/link';
 import {copy,Lang,marketName} from '@/lib/i18n';
 import {countryColor} from '@/lib/colors';
-import type {Data} from '@/lib/schema';
+import type {EditorialData as Data} from '@/lib/editorial-data';
 export default function Map({d,l,p,layer,selected,inline=false}:{d:Data;l:Lang;p:string;layer:string;selected?:string;inline?:boolean}){
  const c=copy(l),geo=JSON.parse(fs.readFileSync('public/geo/americas.json','utf8')) as FeatureCollection<Geometry,{code:string;name:string}>;
  const main=geoMercator().center([-64,-13]).scale(380).translate([390,380]);
